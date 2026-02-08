@@ -1,0 +1,1 @@
+[Omega, Tf, A1, A2] = calc_transmissibility(p_current, Fw);
